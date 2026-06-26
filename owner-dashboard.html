@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Owner Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-owner">
+    <nav class="navbar">
+        <a class="brand" href="index.html">StayNest</a>
+        <div class="navbar-right">
+            <form class="search-box search-form">
+                <input type="search" class="search-input" placeholder="Search...">
+                <button class="search-btn" type="submit">Search</button>
+            </form>
+            <div class="nav-links">
+                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link" href="hostel.html">Hostel</a>
+                <a class="nav-link owner-only" id="ownerNavLink" href="owner-dashboard.html">Owner Panel</a>
+            </div>
+            <span class="role-indicator" id="roleIndicator"></span>
+            <div class="profile-menu">
+                <button class="profile-btn" id="profileBtn">Profile v</button>
+                <div class="dropdown" id="profileDropdown">
+                    <a href="profile.html">Profile</a>
+                    <a href="login.html">Login</a>
+                    <a href="register.html">Register</a>
+                    <a href="logout.html">Logout</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="content">
+        <section id="ownerGate">
+            <p class="page-message info">Checking owner access.</p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Copyright 2026 StayNest. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
